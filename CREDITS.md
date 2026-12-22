@@ -1,16 +1,16 @@
-# Autoría y procedencia
+# Créditos y notas de las prácticas
 
-**Manuel Eduardo Pabón Rodrigo** es el único autor de las seis prácticas académicas de la materia de Microcontroladores, cursada en Ingeniería Biomédica en 2025.
+Hice estas prácticas durante el curso de Microcontroladores. Para los primeros cinco ejercicios trabajé con los registros del PIC directamente. Para el último también usé bibliotecas que me ayudaron a leer el sensor y a escribir en la pantalla.
 
-## Dependencias de la práctica 06
+## Bibliotecas de la práctica 06
 
-Los controladores ADC, I²C y LCD por I²C son obra del **Ing. Abiezer Hernandez O.**, de Electrónica y Circuitos, según las cabeceras originales. La copia local de trabajo conserva sus archivos y créditos. Se excluyen de Git porque no se identificó una licencia de redistribución.
+Las bibliotecas para el ADC, I²C y la pantalla LCD llevan el crédito del **Ing. Abiezer Hernandez O.**, de Electrónica y Circuitos. Las conservé en mi copia local y las dejé fuera del repositorio porque no encontré una licencia que permitiera redistribuirlas.
 
 Para reproducir la práctica desde un clon, coloca una copia autorizada de `adc.c`, `adc.h`, `i2c.c`, `i2c.h`, `lcd_i2c.c` y `lcd_i2c.h` en `labs/06-temperatura/temperatura.X/`. En el material de la materia corresponden a la carpeta `sensor.X` de la práctica 05 de ADC y LCD.
 
-## Edición para el portafolio
+## Qué cambié al organizar los archivos
 
-Se conservaron los nombres de los archivos fuente y los comentarios del estudiante. Se normalizaron la codificación a UTF-8 y los nombres de los proyectos. Se retiraron respaldos, compilaciones y configuraciones privadas de MPLAB.
+Mantuve los nombres de los archivos de código y mis comentarios de clase. Guardé el código en UTF-8, ajusté los nombres de los proyectos y dejé fuera los respaldos, los archivos compilados y la configuración local de MPLAB.
 
 | Práctica | Ajuste |
 |---|---|

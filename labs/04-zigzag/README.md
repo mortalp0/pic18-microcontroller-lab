@@ -2,9 +2,9 @@
 
 [Índice](../../README.md) · [Código en C](zigzag.X/newmain.c) · [Circuito de Proteus](circuito.pdsprj)
 
-Los LED se encienden de forma acumulativa en dos sentidos. Cada paso dura 300 ms. Al terminar se apagan ambos puertos y se vuelven a consultar los botones. Mantener uno pulsado repite el recorrido.
+Para lograr el zigzag, alterné las salidas de los puertos B y D. Cada 300 ms se enciende un LED más y los anteriores se quedan encendidos. Al terminar el recorrido se apagan todos. Usé un botón para cada sentido, así que si dejas uno presionado, la secuencia se repite.
 
-## Prueba propuesta
+## Cómo probarlo en Proteus
 
 Activa RA1 y observa RB0, RD1, RB2, RD3, RB4, RD5, RB6 y RD7 en ese orden. Suelta RA1 y activa RA0 para invertir el recorrido.
 

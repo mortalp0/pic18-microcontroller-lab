@@ -1,14 +1,12 @@
-# Microcontroladores · PIC18F4550
+# Prácticas con el PIC18F4550
 
-**Manuel Eduardo Pabón Rodrigo** · Autor único de las prácticas
+Soy **Manuel Eduardo Pabón Rodrigo** y aquí reuní seis prácticas que hice para la materia de **Microcontroladores** en el octavo cuatrimestre de Ingeniería Biomédica, entre enero y marzo de 2025.
 
-Ingeniería Biomédica · Octavo cuatrimestre · Enero a marzo de 2025
-
-Desarrollé estas seis prácticas para la materia de **Microcontroladores**. Empecé con dos botones y un display de siete segmentos. En la última práctica usé el convertidor analógico-digital para leer un sensor y mostrar la temperatura en una pantalla LCD por I²C.
+Empecé con un contador que podía subir o bajar del 0 al 9 con dos botones. Después trabajé con secuencias de luces y con el rebote de los botones. Para la última práctica usé el PIC para leer el voltaje de un sensor, calcular la temperatura y mostrarla en una pantalla LCD por I²C.
 
 ## Prácticas
 
-Cada carpeta reúne el código en C, el proyecto de MPLAB X y el circuito de Proteus. La numeración indica el orden de lectura del repositorio.
+En cada carpeta dejé el programa en C, el proyecto de MPLAB X y el circuito de Proteus. Ordené las prácticas de la más sencilla a la más completa.
 
 | Práctica | Entrada | Comportamiento esperado |
 |---|---|---|
@@ -27,10 +25,8 @@ Cada carpeta reúne el código en C, el proyecto de MPLAB X y el circuito de Pro
 4. Abre `circuito.pdsprj` en Proteus. En las propiedades del PIC, cambia **Program File** por el HEX recién generado. Los circuitos conservan la ruta de mi equipo universitario. El código calcula los retardos para una frecuencia de CPU de 48 MHz.
 5. Ejecuta la simulación y compara las salidas con la prueba de cada carpeta.
 
-## Alcance de la revisión
+## Sobre esta versión
 
-Conservé los circuitos originales y la estructura de los programas. El primer commit permite consultar el código anterior a los ajustes. En la versión de portafolio revisé la lectura de los pulsadores, el estado inicial de las salidas y el canal analógico del sensor.
+Conservé los circuitos que usé en clase. Al organizar los archivos para GitHub hice [algunos ajustes en el código](CREDITS.md). Si quieres comparar las dos versiones, en el primer commit está el código original.
 
-Las pruebas descritas son resultados esperados a partir del código. Queda pendiente verificar la compilación con XC8 y ejecutar los circuitos en Proteus.
-
-[Autoría, dependencias y cambios](CREDITS.md)
+En cada práctica explico qué debería pasar al simularla. Todavía me falta compilar esta versión con XC8 y probarla en Proteus.

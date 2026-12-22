@@ -2,9 +2,9 @@
 
 [Índice](../../README.md) · [Código en C](semaforo.X/newmain.c) · [Circuito de Proteus](circuito.pdsprj)
 
-El botón alterna entre el ciclo normal y el parpadeo de RD1. La consulta del botón ocurre entre ciclos. Una pulsación breve durante un retardo puede pasar inadvertida. Es una simulación didáctica.
+Programé un semáforo con tres LED y agregué un botón en RA0 para hacer parpadear el de RD1. Un detalle de esta simulación es que el PIC revisa el botón al terminar cada ciclo. Si lo presionas y lo sueltas durante uno de los retardos, puede que el semáforo siga su secuencia normal.
 
-## Prueba propuesta
+## Cómo probarlo en Proteus
 
 Con RA0 en bajo, comprueba RD0 durante 500 ms, RD1 durante 200 ms y RD2 durante 900 ms. Mantén RA0 en alto hasta terminar el ciclo. RD1 debe alternar 200 ms encendido y 200 ms apagado.
 

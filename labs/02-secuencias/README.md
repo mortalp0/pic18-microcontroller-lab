@@ -2,9 +2,9 @@
 
 [Índice](../../README.md) · [Código en C](secuencias.X/newmain.c) · [Circuito de Proteus](circuito.pdsprj)
 
-Cada entrada selecciona un patrón de ocho LED. Cada patrón se repite cuatro veces con pasos de 100 ms. Si hay dos entradas activas, se atiende primero la de menor índice.
+Programé cuatro secuencias para los mismos ocho LED y asigné un botón a cada una. Cada secuencia se repite cuatro veces y cambia cada 100 ms. Como reviso las entradas en orden, si presionas dos botones a la vez, el programa le da prioridad al que aparece primero, de RA0 a RA3.
 
-## Prueba propuesta
+## Cómo probarlo en Proteus
 
 Activa una entrada por vez. RA0 recorre RD0 a RD7, RA1 invierte el recorrido, RA2 mueve dos luces hacia el centro y de vuelta, RA3 alterna dos grupos de cuatro.
 

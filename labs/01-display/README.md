@@ -2,9 +2,9 @@
 
 [Índice](../../README.md) · [Código en C](display.X/newmain.c) · [Circuito de Proteus](circuito.pdsprj)
 
-Al soltar RB0 aumenta el dígito. RB1 lo reduce. La tabla led convierte cada número en el patrón de segmentos del puerto D. El programa espera a que se suelte el pulsador.
+Usé dos botones para subir y bajar el número del display. Conecté el de subir a RB0 y el de bajar a RB1. El número cambia al soltar el botón. Para elegir qué segmentos encender, guardé en el arreglo `led` un valor por cada dígito y lo envié al puerto D.
 
-## Prueba propuesta
+## Cómo probarlo en Proteus
 
 Arranca en 0. Pulsa y suelta RB1 y comprueba que sigue en 0. Repite con RB0 diez veces y confirma que se detiene en 9.
 

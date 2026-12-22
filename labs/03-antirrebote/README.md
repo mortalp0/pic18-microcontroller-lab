@@ -2,9 +2,9 @@
 
 [Índice](../../README.md) · [Código en C](antirrebote.X/newmain.c) · [Circuito de Proteus](circuito.pdsprj)
 
-Una pulsación completa incrementa el contador binario. El programa vuelve a leer la entrada después de 10 ms tanto al pulsar como al soltar. Es un filtro por software con espera bloqueante.
+La idea era que el contador avanzara una sola vez por cada pulsación. El detalle es que los contactos del botón pueden rebotar y el PIC puede detectar varios cambios seguidos. Para reducir ese efecto, hice que el programa esperara 10 ms antes de volver a leer RA0, tanto al presionar como al soltar el botón. Mientras espera, el programa se queda en ese paso.
 
-## Prueba propuesta
+## Cómo probarlo en Proteus
 
 Mantén RA0 en alto y observa que el valor no avanza. Suéltalo y comprueba un solo incremento en RD0 a RD3. Tras 15, la siguiente pulsación devuelve el contador a 0.
 
