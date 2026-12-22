@@ -1,0 +1,17 @@
+build/
+dist/
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+*.workspace
+*.bak
+Backup*/
+*.hex
+*.elf
+*.pdsprj.*
+/labs/06-temperatura/temperatura.X/adc.c
+/labs/06-temperatura/temperatura.X/adc.h
+/labs/06-temperatura/temperatura.X/i2c.c
+/labs/06-temperatura/temperatura.X/i2c.h
+/labs/06-temperatura/temperatura.X/lcd_i2c.c
+/labs/06-temperatura/temperatura.X/lcd_i2c.h
