@@ -1,6 +1,6 @@
 # Prácticas con el PIC18F4550
 
-Soy **Manuel Eduardo Pabón Rodrigo** y aquí reuní seis prácticas que hice para la materia de **Microcontroladores** en el octavo cuatrimestre de Ingeniería Biomédica, entre enero y marzo de 2025.
+Aquí reuní seis prácticas que hice para la materia de **Microcontroladores** en el octavo cuatrimestre de Ingeniería Biomédica, entre enero y marzo de 2025.
 
 Empecé con un contador que podía subir o bajar del 0 al 9 con dos botones. Después trabajé con secuencias de luces y con el rebote de los botones. Para la última práctica usé el PIC para leer el voltaje de un sensor, calcular la temperatura y mostrarla en una pantalla LCD por I²C.
 
