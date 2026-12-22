@@ -76,25 +76,30 @@
 #include <xc.h> //Se incluye libreria principal
 
 void main() {
-    
+
     ADCON1bits.PCFG = 0x0F; //Configuramos todos los pines como digitales
     TRISAbits.RA0 = 1; //RA0 como entrada
     TRISD = 0x00; //Todos los pines del puerto D como salida
     LATD = 0x00; //Limpiamos puerto D de valores anteriores
     char i = 0; //Asignamos un contador
-    
+
     while(1){ //Iniciamos ciclo infinito
         if(PORTAbits.RA0 == 1){ //Si P1 esta presionado entra en ciclo IF
-            
-            while(PORTAbits.RA0 == 1){ //Este es el antirebote, mientras este pusheado el button hay un delay infinito
-                __delay_ms(10); //delay
-            }
-            
-            if(i >= 15){  // Tomamos en cuenta el contador con un maximo de 14 ciclos debido a los bits
+
+            __delay_ms(10);
+            if (PORTAbits.RA0 == 0) continue; // Descartar un pulso breve
+            do {
+                while (PORTAbits.RA0 == 1) {
+                    __delay_ms(10);
+                }
+                __delay_ms(10); // Confirmar que se soltó el botón
+            } while (PORTAbits.RA0 == 1);
+
+            if(i >= 15){ // Cuatro bits permiten contar de 0 a 15
                 i = 0; // Llevamos contador a cero
                 LATD = i; //Mostramos leds en contador
             }
-            
+
             else{ //Dado caso no se cumpla lo anterior, se procede de manera normal
                 i++ ; //incremento del contador
                 LATD = i ; //Mostramos leds en contador

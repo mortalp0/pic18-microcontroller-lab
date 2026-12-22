@@ -22,21 +22,21 @@
 
 #include <xc.h>
 #include <stdio.h>
-#include "i2c.h"      
-#include "lcd_i2c.h"  
-#include "adc.h"      
+#include "i2c.h"
+#include "lcd_i2c.h"
+#include "adc.h"
 
-#define _XTAL_FREQ 48000000  
+#define _XTAL_FREQ 48000000
 
-char buffer[20]; 
-int valor_adc;    
-float temperatura; 
+char buffer[20];
+unsigned int valor_adc;
+float temperatura;
 char i;
 
 void main() {
     // Inicialización de ADC
     ADC_Init(AN0_ANALOG);  // Inicializa el ADC en el canal AN0
-    ADCON1bits.PCFG = 0x0F;  // Configura los pines como digitales, excepto AN0
+    TRISAbits.TRISA0 = 1; // Conservar AN0 analógico tras ADC_Init
 
     // Inicialización del I2C y LCD
     I2C_Init_Master(I2C_100KHZ);  // Inicializa I2C en modo maestro a 100 kHz
@@ -60,7 +60,7 @@ void main() {
 
         // Mostrar la temperatura calculada en la segunda línea del LCD
         Lcd_Set_Cursor(2, 1);  // Posiciona el cursor en la segunda fila, primera columna
-        sprintf(buffer, "Temp: %0.2fC", temperatura);  // Formatea la temperatura en una cadena
+        sprintf(buffer, "Temp: %0.2fC  ", temperatura);  // Formatea la temperatura en una cadena
         Lcd_Write_String(buffer);  // Escribe la cadena en el LCD
 
         // Control de LEDs según la temperatura
@@ -74,7 +74,7 @@ void main() {
                 LATDbits.LD3 = 0;
                 __delay_ms(200);
             }
-        } 
+        }
         else if (temperatura > 20 && temperatura <= 40) {
             LATDbits.LD0 = 0;  // Apagar LED 0
             LATDbits.LD1 = 1;  // Encender LED 1
@@ -85,7 +85,7 @@ void main() {
                 LATDbits.LD3 = 0;
                 __delay_ms(100);
             }
-        } 
+        }
         else if (temperatura > 40) {
             LATDbits.LD0 = 0;  // Apagar LED 0
             LATDbits.LD1 = 0;  // Apagar LED 1
@@ -96,6 +96,10 @@ void main() {
                 LATDbits.LD3 = 0;
                 __delay_ms(50);
             }
+        }
+
+        else {
+            LATD = 0; // Sin lectura positiva, apagar los indicadores
         }
 
         // Retardo para actualizar la pantalla cada 150 ms

@@ -80,50 +80,54 @@
 
 void main() { //codigo principal
     ADCON1bits.PCFG = 0x0F; //Todos los pines como digitales
-    TRISA = 1; //Puerta A como entrada
+    TRISA = 0x03; // RA0 y RA1 como entradas
     TRISB = 0; //Puerto B como salidas
     TRISD = 0; //Puerto D como salidas
-    
-    if(p1 == 1){ //Si se presiona p1 se inicia secuencia de leds 1
-        LATBbits.LB0 = 1; //Se enciende posicion B0
-        __delay_ms(300); //Delay de 300ms
-        LATDbits.LD1 = 1; //Se enciende posicion D1
-        __delay_ms(300); //Delay de 300ms
-        LATBbits.LB2 = 1; //Se enciende posicion B2
-        __delay_ms(300); //Delay de 300ms
-        LATDbits.LD3 = 1; //Se enciende posicion D3
-        __delay_ms(300); //Delay de 300ms
-        LATBbits.LB4 = 1; //Se enciende posicion B4
-        __delay_ms(300); //Delay de 300ms
-        LATDbits.LD5 = 1; //Se enciende posicion D5
-        __delay_ms(300); //Delay de 300ms
-        LATBbits.LB6 = 1; //Se enciende posicion B6
-        __delay_ms(300); //Delay de 300ms
-        LATDbits.LD7 = 1; //Se enciende posicion D7
-        __delay_ms(300); //Delay de 300ms
-        
-        LATB = 0; //Reinicio puerto B
-        LATD = 0; //Reinicio puerto D
-    }
-    
-        if(p2 == 1){  //Si se presiona p2 se inicia secuencia de leds 2
-        LATDbits.LD7 = 1; //Se enciende posicion D7
-        __delay_ms(300); //Delay de 300ms
-        LATBbits.LB6 = 1; //Se enciende posicion B6
-        __delay_ms(300); //Delay de 300ms
-        LATDbits.LD5 = 1; //Se enciende posicion D5
-        __delay_ms(300); //Delay de 300ms
-        LATBbits.LB4 = 1; //Se enciende posicion B4
-        __delay_ms(300); //Delay de 300ms
-        LATDbits.LD3 = 1; //Se enciende posicion D3
-        __delay_ms(300); //Delay de 300ms
-        LATBbits.LB2 = 1; //Se enciende posicion B2
-        __delay_ms(300); //Delay de 300ms
-        LATDbits.LD1 = 1; //Se enciende posicion D1
-        __delay_ms(300); //Delay de 300ms
-        LATBbits.LB0 = 1; //Se enciende posicion B0
-        __delay_ms(300); //Delay de 300ms
-        LATB = 0; //Reinicio puerto B
-        LATD = 0; //Reinicio puerto D
+
+    LATB = 0;
+    LATD = 0;
+    while (1) {
+        if(p1 == 1){ //Si se presiona p1 se inicia secuencia de leds 1
+            LATBbits.LB0 = 1; //Se enciende posicion B0
+            __delay_ms(300); //Delay de 300ms
+            LATDbits.LD1 = 1; //Se enciende posicion D1
+            __delay_ms(300); //Delay de 300ms
+            LATBbits.LB2 = 1; //Se enciende posicion B2
+            __delay_ms(300); //Delay de 300ms
+            LATDbits.LD3 = 1; //Se enciende posicion D3
+            __delay_ms(300); //Delay de 300ms
+            LATBbits.LB4 = 1; //Se enciende posicion B4
+            __delay_ms(300); //Delay de 300ms
+            LATDbits.LD5 = 1; //Se enciende posicion D5
+            __delay_ms(300); //Delay de 300ms
+            LATBbits.LB6 = 1; //Se enciende posicion B6
+            __delay_ms(300); //Delay de 300ms
+            LATDbits.LD7 = 1; //Se enciende posicion D7
+            __delay_ms(300); //Delay de 300ms
+
+            LATB = 0; //Reinicio puerto B
+            LATD = 0; //Reinicio puerto D
+        }
+
+            if(p2 == 1){  //Si se presiona p2 se inicia secuencia de leds 2
+            LATDbits.LD7 = 1; //Se enciende posicion D7
+            __delay_ms(300); //Delay de 300ms
+            LATBbits.LB6 = 1; //Se enciende posicion B6
+            __delay_ms(300); //Delay de 300ms
+            LATDbits.LD5 = 1; //Se enciende posicion D5
+            __delay_ms(300); //Delay de 300ms
+            LATBbits.LB4 = 1; //Se enciende posicion B4
+            __delay_ms(300); //Delay de 300ms
+            LATDbits.LD3 = 1; //Se enciende posicion D3
+            __delay_ms(300); //Delay de 300ms
+            LATBbits.LB2 = 1; //Se enciende posicion B2
+            __delay_ms(300); //Delay de 300ms
+            LATDbits.LD1 = 1; //Se enciende posicion D1
+            __delay_ms(300); //Delay de 300ms
+            LATBbits.LB0 = 1; //Se enciende posicion B0
+            __delay_ms(300); //Delay de 300ms
+            LATB = 0; //Reinicio puerto B
+            LATD = 0; //Reinicio puerto D
+        }
     }
 }

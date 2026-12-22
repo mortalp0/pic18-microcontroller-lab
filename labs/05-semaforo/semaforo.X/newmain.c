@@ -76,11 +76,12 @@
 #include <xc.h> //Incluimos librerias de C
 
 void main(){ //iniciamos codigo
-    
+
     ADCON1bits.PCFG = 0x0F; // Configura todos los pines como entradas digitales
     TRISAbits.RA0 = 1;     // Configura RA0 como entrada
+    LATD = 0x00;
     TRISD = 0x00;          // Configura Puerto D como salida
-    
+
     while(1){ //bucle infinito
         if(PORTAbits.RA0 == 0){ //Si no se ha presionado boton de emergencia
         LATDbits.LATD0 = 1; //Se prende led verde por 500ms
@@ -93,7 +94,7 @@ void main(){ //iniciamos codigo
         __delay_ms(900); //delay de 900ms
         LATDbits.LATD2 = 0; //Se apaga led rojo y reinicia el ciclo
         }
-        
+
         else if(PORTAbits.RA0 == 1){ //En dado caso se presione el boton de emergencia
             while(PORTAbits.RA0 == 1){ //Mientras el boton este presionado
             LATDbits.LATD1 = 1; //Se prende led led amarillo
