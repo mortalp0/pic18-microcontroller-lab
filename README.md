@@ -17,6 +17,14 @@ En cada carpeta dejé el programa en C, el proyecto de MPLAB X y el circuito de 
 | [05 · Semáforo con modo intermitente](labs/05-semaforo/) | RA0 | El botón alterna entre el ciclo normal y el parpadeo de RD1. |
 | [06 · Temperatura con ADC y LCD por I²C](labs/06-temperatura/) | AN0 | La pantalla muestra la lectura digital y la temperatura estimada. |
 
+## Imágenes de las prácticas
+
+En cada práctica incluí las capturas de Proteus y del código que entregué en clase. En las prácticas 02 a 06 también dejé los diagramas de flujo. Las capturas conservan la versión original, anterior a los [ajustes del código](CREDITS.md).
+
+[![Montaje en protoboard de la práctica de temperatura](labs/06-temperatura/imagenes/montaje.png)](labs/06-temperatura/)
+
+*Práctica 06 · Montaje del sensor de temperatura con pantalla LCD.*
+
 ## Compilación y simulación
 
 1. Abre la carpeta con extensión `.X` de la práctica en MPLAB X IDE. Selecciona PIC18F4550 y XC8. Los proyectos originales registran XC8 3.00.
